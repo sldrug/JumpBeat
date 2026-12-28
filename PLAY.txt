@@ -1,0 +1,105 @@
+JumpBeat · PortPAK · PSP-1000 / PSP-3000 / PPSSPP
+https://playjumpbeat.com/
+https://www.youtube.com/@PortPAKGames
+
+ENGLISH
+-------
+
+Play all 15 songs and Warm Paws offline. You only need an account to post scores.
+
+Install and play
+----------------
+
+Back up your whole game folder before updating. Keep installations for different servers separate. Use the original ZIP on each device. A game folder contains private files after first launch.
+
+On a homebrew-enabled PSP-1000 or PSP-3000, extract JumpBeat-2.0-PSP.zip and copy the JumpBeat20 folder from PSP/GAME/ into PSP/GAME/ on your Memory Stick. Check for PSP/GAME/JumpBeat20/EBOOT.PBP. Open Game → Memory Stick → JumpBeat.
+
+In PPSSPP, extract the full ZIP to a writable folder and open PSP/GAME/JumpBeat20/EBOOT.PBP. Map the analog stick separately from the D-pad.
+
+On Android, use a file manager to extract the ZIP to an accessible folder. On iPhone, open Files → Downloads and tap the ZIP to extract it. On your phone, open PPSSPP and browse to the extracted PSP → GAME → JumpBeat20 folder under Games. Open EBOOT.PBP. If PPSSPP cannot see the folder, move the entire game folder into PPSSPP's games directory.
+
+Press ×, pick English or Russian, enter a nickname and press START. Press × for Warm Paws or ○ to skip to the song list. Before the lesson choose ← Fill or → Approach, then press ×. Tap on the white flash. Change the cue in △ → Timing Ring and save with ○.
+
+Your MP3s
+---------
+
+Copy MP3s into PSP/GAME/JumpBeat20/Music/ and press SELECT in the song list. Pick a song with ↑ ↓, press ×, pick a difficulty and press × again. The first play generates and saves five charts. A steady beat usually works best.
+
+Link a PSP and post a score
+---------------------------
+
+1. Open https://playjumpbeat.com/#account on a phone or computer. Sign in, or select Register, choose a nickname and password and select Create account.
+2. Turn on WLAN. From the song list press START → □. Use ← → to choose a saved Wi-Fi connection and press ×. In PPSSPP, enable networking first.
+3. Keep the code on the PSP screen. Within five minutes, enter it on the website and select Link PSP. Wait for sync to finish.
+4. After playing, press × once if the rank fills the screen. On the results table press □ to send your score. A second press of × starts a retry.
+
+Under Settings → Recovery code, generate and save your recovery file separately from your password. This file lets you reset a forgotten password. Keep the file and your pairing code private.
+
+Sync can also send queued scores. The server checks your game build and verifies scores by replaying your button and stick inputs. Your nickname, results and track titles can be public. Your MP3 files stay on your device.
+
+Update and recovery
+-------------------
+
+Make room for a new EBOOT.PBP. Plug in or charge to 30% or higher. Keep power on and leave the card inserted until the update finishes. If interrupted and EBOOT.PBP is missing, restore a verified EBOOT.BAK as EBOOT.PBP. If PPSSPP reports EBOOT.PBP LOCKED, quit the emulator. Back up the folder first. If EBOOT.NEW is present, rename EBOOT.PBP to EBOOT.BAK and EBOOT.NEW to EBOOT.PBP, preserving any older backup separately.
+
+Turn on WLAN and open △ → Update from the song list. Pick the connection with ← → and press × to check. Press × again to install an available update. JumpBeat verifies the signature. Wait for completion before exiting and restarting.
+
+For a manual update on the same server, back up JumpBeat20 and replace only EBOOT.PBP. Copy server.jbc from the official ZIP if missing. Keep Music, Cache, your profile and connection files.
+
+Credits
+-------
+
+PortPAK made JumpBeat with help from AI and a whole lot of love for osu! and rhythm games. Codex helped with programming and writing. We used ImageGen for the cat and backgrounds, and Suno to make the ten Starter Pack tracks. JumpBeat analyses your MP3s on your device.
+
+JumpBeat uses minimp3, BearSSL, Steve Reid’s public domain SHA-1 implementation and the Bangers, Barlow Condensed and Russo One fonts. The game folder includes the library and font notices.
+
+РУССКИЙ
+-------
+
+Все 15 песен и урок Warm Paws доступны без сети. Аккаунт понадобится для отправки результатов.
+
+Установка и первый запуск
+-------------------------
+
+Перед обновлением сохрани копию всей папки игры. Сборки для разных серверов держи отдельно. На каждое устройство ставь игру из исходного ZIP. После первого запуска папка игры содержит личные файлы.
+
+На PSP-1000 или PSP-3000 с поддержкой homebrew распакуй JumpBeat-2.0-PSP.zip и скопируй папку JumpBeat20 из PSP/GAME/ в PSP/GAME/ на карте Memory Stick. Проверь путь PSP/GAME/JumpBeat20/EBOOT.PBP. Открой Игра → Memory Stick → JumpBeat.
+
+Для PPSSPP распакуй весь архив в папку с доступом на запись и открой PSP/GAME/JumpBeat20/EBOOT.PBP. Назначь стик отдельно от крестовины.
+
+На Android открой ZIP в файловом менеджере и распакуй в папку, доступную для PPSSPP. На iPhone открой «Файлы» → «Загрузки» и коснись ZIP. В PPSSPP выбери распакованную папку PSP → GAME → JumpBeat20 и открой EBOOT.PBP.
+
+Нажми ×, выбери язык, введи ник и подтверди кнопкой START. Нажми × для урока Warm Paws или ○ для перехода к песням. Перед уроком выбери ← Заполнение или → Сведение и нажми ×. Лови белую вспышку. Сменить режим можно через △ → Кольцо. Кнопка ○ сохраняет выбор.
+
+Свои MP3
+--------
+
+Скопируй MP3 в PSP/GAME/JumpBeat20/Music/ и нажми SELECT в списке песен. Выбери трек кнопками ↑ ↓, нажми ×, выбери сложность и снова нажми ×. При первой игре JumpBeat создаст и сохранит пять карт. Лучше всего подходят треки с чётким ритмом.
+
+Привязка PSP и отправка результата
+----------------------------------
+
+1. Открой https://playjumpbeat.com/#account на телефоне или компьютере. Войди или выбери «Регистрация», введи ник и пароль и нажми «Создать аккаунт».
+2. Включи WLAN. В списке песен нажми START → □. Стрелками ← → выбери сохранённое подключение Wi-Fi и нажми ×. В PPSSPP сначала разреши сетевое подключение.
+3. Оставь код на экране PSP. В течение пяти минут введи его на сайте и нажми «Подключить PSP». Дождись завершения синхронизации.
+4. После песни нажми × один раз, если видишь экран ранга. В таблице результатов нажми □ для отправки. Повторное нажатие × начнёт партию заново.
+
+В разделе «Настройки → Код восстановления» создай и скачай файл. Он понадобится для сброса забытого пароля. Храни файл отдельно от пароля. Никому не передавай этот файл и код привязки.
+
+При синхронизации игра может отправить и накопленные результаты. Сервер сверяет сборку игры и пересчитывает очки по записи нажатий и движений стика. Ник, результаты и названия треков могут быть видны всем. Сами MP3 остаются на устройстве.
+
+Обновление и восстановление
+---------------------------
+
+Освободи место под новый EBOOT.PBP. Подключи питание или заряди PSP хотя бы до 30%. Оставь питание включённым и карту на месте до завершения установки. Если после сбоя пропал EBOOT.PBP, восстанови его из проверенного EBOOT.BAK. При ошибке «EBOOT.PBP занят» закрой PPSSPP и сделай копию папки. Если есть EBOOT.NEW, сохрани старый бэкап отдельно, переименуй EBOOT.PBP в EBOOT.BAK, а EBOOT.NEW в EBOOT.PBP.
+
+Включи WLAN и открой △ → Обновление в списке песен. Выбери подключение стрелками ← → и нажми × для проверки. Если есть обновление, подтверди установку кнопкой ×. Игра проверит подпись. Дождись завершения, затем выйди и запусти игру заново.
+
+Для ручного обновления на том же сервере сохрани копию JumpBeat20 и замени только EBOOT.PBP. Если server.jbc отсутствует, добавь его из официального ZIP. Сохрани Music, Cache, профиль и файлы подключения.
+
+Авторы
+------
+
+Мы в PortPAK сделали JumpBeat с помощью ИИ и с большой любовью к osu! и ритм-играм. Codex помог с кодом и текстами. Кота и фоны мы создали с помощью ImageGen, а десять треков Starter Pack — с помощью Suno. Твои MP3 игра анализирует прямо на устройстве.
+
+В JumpBeat используются minimp3, BearSSL, реализация SHA-1 Стива Рида из общественного достояния и шрифты Bangers, Barlow Condensed и Russo One. Тексты лицензий библиотек и шрифтов лежат в папке игры.
